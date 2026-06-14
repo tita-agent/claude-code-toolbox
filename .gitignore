@@ -1,0 +1,14 @@
+# OS / editor cruft
+.DS_Store
+*.swp
+
+# backups & debug artifacts produced at runtime
+*.bak
+statusline-debug.json
+
+# python
+__pycache__/
+*.pyc
+
+# packaged archives (the repo itself is the distribution)
+*.tar.gz
